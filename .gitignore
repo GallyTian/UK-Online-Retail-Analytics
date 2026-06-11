@@ -1,0 +1,31 @@
+# R / RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+rsconnect/
+
+# Rendered outputs (regenerate from .Rmd)
+reports/output/*.html
+reports/output/*.pdf
+reports/cn/*.html
+reports/en/*.html
+
+# Data (raw is versioned, processed is derived)
+data/processed/*
+!data/processed/.gitkeep
+
+# Output directories (generated content)
+output/figures/*
+!output/figures/.gitkeep
+output/tables/*
+!output/tables/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.Rout
